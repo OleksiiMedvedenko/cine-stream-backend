@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineStreamBackend.API", "CineStreamBackend.API\CineStreamBackend.API.csproj", "{710F88ED-9CF3-448C-AA43-0AF2A4E7AE7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Models", "Models\Models.csproj", "{D53923BA-1FFF-4B87-AE91-5058EEBBCA2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineStreamBackend.Infrastructure.EF", "CineStreamBackend.Infrastructure.EF\CineStreamBackend.Infrastructure.EF.csproj", "{15E3FE7F-D9C9-414E-B2CE-87E76A745FEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineStreamBackend.Core", "CineStreamBackend.Core\CineStreamBackend.Core.csproj", "{3464E8FD-9F68-49DA-9211-8FBD9F0EA8F7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{901F1B8E-C1EF-4B1D-93D6-0666D402A1F8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{710F88ED-9CF3-448C-AA43-0AF2A4E7AE7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{710F88ED-9CF3-448C-AA43-0AF2A4E7AE7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{710F88ED-9CF3-448C-AA43-0AF2A4E7AE7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{710F88ED-9CF3-448C-AA43-0AF2A4E7AE7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D53923BA-1FFF-4B87-AE91-5058EEBBCA2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D53923BA-1FFF-4B87-AE91-5058EEBBCA2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D53923BA-1FFF-4B87-AE91-5058EEBBCA2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D53923BA-1FFF-4B87-AE91-5058EEBBCA2B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15E3FE7F-D9C9-414E-B2CE-87E76A745FEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15E3FE7F-D9C9-414E-B2CE-87E76A745FEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15E3FE7F-D9C9-414E-B2CE-87E76A745FEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15E3FE7F-D9C9-414E-B2CE-87E76A745FEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3464E8FD-9F68-49DA-9211-8FBD9F0EA8F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3464E8FD-9F68-49DA-9211-8FBD9F0EA8F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3464E8FD-9F68-49DA-9211-8FBD9F0EA8F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3464E8FD-9F68-49DA-9211-8FBD9F0EA8F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {410718E3-E0E6-4D8E-94B6-0B3385F6AF18}
+	EndGlobalSection
+EndGlobal
